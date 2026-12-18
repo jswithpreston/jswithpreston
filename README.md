@@ -18,7 +18,7 @@
 | [AgriConnect](https://github.com/jswithpreston/AgriConnect) | Mobile marketplace where farmers list crops and buyers search, filter by district and quality, view a map and chat. | React Native (Expo), Zustand, React Query |
 | [Prestron website](https://github.com/jswithpreston/Prestron) | Production marketing site with analytics, SEO and static generation. | Next.js 16, Tailwind v4, Motion |
 | [Kingsland Distributors](https://github.com/prestronhq/Kingsland-Distributers-Ltd) | E-commerce site for a real distribution client: product catalogue, cart, wishlist and checkout. | Next.js 16, React 19, Zod, Zustand |
-| [Coordination System](https://github.com/prestronhq/Cordination-System) | Sector reporting system: officers submit updates, admins review, search and export reports to PDF and Excel, plus a public bulletin. | Next.js, Prisma, Radix UI |
+| [Coordination System](https://github.com/prestronhq/Coordination-System) | Sector reporting system: officers submit updates, admins review, search and export reports to PDF and Excel, plus a public bulletin. | Next.js, Prisma, Radix UI |
 
 ### Tech I use
 
